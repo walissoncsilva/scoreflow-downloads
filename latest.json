@@ -1,7 +1,7 @@
 {
-  "version": "0.4.5",
-  "versionCode": 10,
-  "file": "ScoreFlow-0.4.5.apk",
-  "sha256": "08bf55680214c5163b00013e4063ce7d105fb5a1c17197e6a2112049ae7d4e48",
-  "notes": "Baixo elétrico: diagramas de digitação com dedos 1–4, cordas soltas, posição da mão e notas por casa para 4 e 5 cordas."
+  "version": "0.4.6",
+  "versionCode": 11,
+  "file": "ScoreFlow-0.4.6.apk",
+  "sha256": "f439bb1237c3c639546bfef08b09fe3d66ce7468ed09f86ebeaf2e69be6fce0d",
+  "notes": "Baixo elétrico: tabelas visuais de digitação em PDF para 4 e 5 cordas. Google Play: Android 16/API 36, App Bundle e atualizações pela Play Store."
 }
