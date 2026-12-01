@@ -1,7 +1,7 @@
 {
-  "version": "0.4.3",
-  "versionCode": 8,
-  "file": "ScoreFlow-0.4.3.apk",
-  "sha256": "b814ca6cd2340843c79879a9c503ee9f940bd5975793f1ad553c75f07909972e",
-  "notes": "Validação da atualização integrada, identificação da versão instalada e consulta sem cache."
+  "version": "0.4.4",
+  "versionCode": 9,
+  "file": "ScoreFlow-0.4.4.apk",
+  "sha256": "11e72dca535e11a1d9e3b1e95d8fa042d628b0103f05fb76992ced0eeac34e8d",
+  "notes": "Estudo: acompanhamento de uma pauta por vez, detecção automática de linhas e faixa visual reduzida."
 }
