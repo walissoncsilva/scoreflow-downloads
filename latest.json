@@ -1,7 +1,7 @@
 {
-  "version": "0.4.4",
-  "versionCode": 9,
-  "file": "ScoreFlow-0.4.4.apk",
-  "sha256": "11e72dca535e11a1d9e3b1e95d8fa042d628b0103f05fb76992ced0eeac34e8d",
-  "notes": "Estudo: acompanhamento de uma pauta por vez, detecção automática de linhas e faixa visual reduzida."
+  "version": "0.4.5",
+  "versionCode": 10,
+  "file": "ScoreFlow-0.4.5.apk",
+  "sha256": "08bf55680214c5163b00013e4063ce7d105fb5a1c17197e6a2112049ae7d4e48",
+  "notes": "Baixo elétrico: diagramas de digitação com dedos 1–4, cordas soltas, posição da mão e notas por casa para 4 e 5 cordas."
 }
