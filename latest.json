@@ -1,7 +1,8 @@
 {
   "version": "0.4.7",
   "versionCode": 12,
-  "file": "PDF-Music-Stand-0.4.7.apk",
-  "sha256": "07e00c839d9c2e3dd939fcab52d915bd3ca88ac04eeaf06ecad203d26be3889b",
-  "notes": "PDF Music Stand 0.4.7: identidade visual atualizada; nome comercial PDF Music Stand. Mantém compatibilidade com a instalação existente."
+  "file": "ScoreFlow-0.4.7.apk",
+  "sha256": "71c7aaca34cba1dbca518485684e78b2e3d5249bc66e1e86634f4313f989e381",
+  "sourceCommit": "cd7e86c81062bea38f9e2932a2bdb1e3c98062a7",
+  "notes": "PDF Music Stand 0.4.7: identidade visual atualizada. Compatibilidade do atualizador corrigida."
 }
