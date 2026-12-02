@@ -1,8 +1,8 @@
 {
-  "version": "0.4.8",
-  "versionCode": 13,
-  "file": "ScoreFlow-0.4.8.apk",
-  "sha256": "8aecdd3ae3640049937bac6e01e15e633fe6640474d814c7c75a8175366ea291",
-  "sourceCommit": "56f4ea11876fe03d89548def6705967374a9847b",
-  "notes": "PDF Music Stand 0.4.8: estudo por pautas ou sistemas, backup ampliado e retomada da última partitura."
+  "version": "0.4.9",
+  "versionCode": 14,
+  "file": "ScoreFlow-0.4.9.apk",
+  "sha256": "877a53c3cf2c185d6b1a3077f464b06061a8934d22de5d7043cfb315d3cd604b",
+  "sourceCommit": "88ece8f7925f459baaa1d7f9d95548710f0962b8",
+  "notes": "PDF Music Stand 0.4.9: PDF e MusicXML na mesma música, ensaio offline por parte, playback com destaque e repetição de compassos."
 }
